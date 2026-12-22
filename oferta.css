@@ -59,6 +59,9 @@ h1 span{white-space:nowrap}
 .btn.n{background:var(--navy);color:#fff}
 .btn.n:hover{background:#1C3A6E}
 .lead .sm{font-size:.98rem;line-height:1.45;color:var(--soft);margin-top:12px}
+.btn[disabled]{opacity:.75;cursor:progress}
+.err{margin-top:12px;padding:12px 14px;border:2px solid #B3261E;color:var(--navy);line-height:1.45}
+.err a{font-weight:600;white-space:nowrap}
 .or{margin-top:16px}
 .or a{font-weight:600;white-space:nowrap}
 .hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
@@ -167,7 +170,7 @@ body:not(:has(.bar)){padding-bottom:0!important}
 @media(max-width:960px){
  .hero{grid-template-columns:1fr}
  .hero .l{padding:16px var(--pad) 26px}
- .pic svg{height:auto;aspect-ratio:676/736}
+ .pic svg{height:auto;aspect-ratio:676/844}
  .set,.two{grid-template-columns:1fr}
  .steps{grid-template-columns:1fr 1fr}
  
