@@ -1,0 +1,27 @@
+# BackPower: wyszukiwarki i asystenci AI są mile widziani.
+User-agent: *
+Allow: /
+
+# OpenAI: wyszukiwanie, przeglądanie, trening, weryfikacja reklam
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: OAI-AdsBot
+Allow: /
+
+# Anthropic (Claude)
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: ClaudeBot
+Allow: /
+
+# Perplexity, Google Gemini, Apple, Bing/Copilot, Meta
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: facebookexternalhit
+Allow: /
+
+Sitemap: https://backpower.pl/sitemap.xml
