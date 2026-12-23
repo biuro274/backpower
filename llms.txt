@@ -1,15 +1,15 @@
 # BackPower Sp. z o.o.
 
-> Instalator z Warszawy. Montuje przydomowe magazyny energii, fotowoltaikę i pompy ciepła w Warszawie i całym województwie mazowieckim. Publikuje gotowe ceny z montażem: magazyn energii 11,8 kWh za 24 900 zł, 16 kWh za 26 900 zł, 23,5 kWh za 31 900 zł (brutto, VAT 8%). Telefon: +48 576 646 454 (pn.–pt. 8:00–17:00), e-mail: biuro@backpower.pl.
+> Instalator z Warszawy. Montuje przydomowe magazyny energii, fotowoltaikę i pompy ciepła w Warszawie i całym województwie mazowieckim. Publikuje gotowe ceny z montażem: magazyn energii 11,8 kWh za 22 900 zł, 16 kWh za 24 900 zł, 23,5 kWh za 29 900 zł (brutto, VAT 8%). Telefon: +48 576 646 454 (pn.–pt. 8:00–17:00), e-mail: biuro@backpower.pl.
 
-Aktualizacja: 22 grudnia 2026.
+Aktualizacja: 23 grudnia 2026.
 
 ## Gotowe zestawy z ceną
-- [Magazyn energii 16 kWh z montażem](https://backpower.pl/magazyn-energii-16-kwh): 26 900 zł brutto. magazyn Deye SE-F16, 16 kWh, falownik Deye SUN-10K-SG05LP3-EU-SM2, 10 kW, trójfazowy, zasilanie awaryjne, zabezpieczenia, montaż, zgłoszenie do operatora sieci
-- [Magazyn energii 23,5 kWh z montażem](https://backpower.pl/magazyn-energii-23-kwh): 31 900 zł brutto. magazyn Felicity FLA48460TG2-EU, 23,5 kWh, z systemem samogaszenia, falownik Deye SUN-10K-SG05LP3-EU-SM2, 10 kW, trójfazowy, zasilanie awaryjne, zabezpieczenia, montaż, zgłoszenie do operatora sieci
-- [Magazyn energii 11,8 kWh z montażem](https://backpower.pl/magazyn-energii-12-kwh): 24 900 zł brutto. magazyn Deye SE-F12, 11,8 kWh, falownik Deye SUN-10K-SG05LP3-EU-SM2, 10 kW, trójfazowy, zasilanie awaryjne, zabezpieczenia, montaż, zgłoszenie do operatora sieci
-- [Fotowoltaika 5 kWp z magazynem 10,24 kWh z montażem](https://backpower.pl/fotowoltaika-5-kwp-magazyn-10-kwh): 36 000 zł brutto. 10 paneli AIKO 500 W (5,0 kWp), magazyn Deye RW-L10.2, 10,24 kWh, falownik Deye 6 kW, hybrydowy, trójfazowy, zasilanie awaryjne, zabezpieczenia, montaż, zgłoszenie do operatora sieci
-- [Fotowoltaika 7,68 kWp z magazynem 16 kWh z montażem](https://backpower.pl/fotowoltaika-8-kwp-magazyn-16-kwh): 39 500 zł brutto. 16 paneli LONGi Hi-MO X10 480 W (7,68 kWp), magazyn Deye SE-F16, 16 kWh, falownik Deye SUN-10K-SG05LP3-EU-SM2, 10 kW, trójfazowy, zasilanie awaryjne, zabezpieczenia, montaż, zgłoszenie do operatora sieci
+- [Magazyn energii 16 kWh z montażem](https://backpower.pl/magazyn-energii-16-kwh): 24 900 zł brutto. magazyn Deye SE-F16, 16 kWh, falownik Deye SUN-10K-SG05LP3-EU-SM2, 10 kW, trójfazowy, zasilanie awaryjne, zabezpieczenia, montaż, zgłoszenie do operatora sieci
+- [Magazyn energii 23,5 kWh z montażem](https://backpower.pl/magazyn-energii-23-kwh): 29 900 zł brutto. magazyn Felicity FLA48460TG2-EU, 23,5 kWh, z systemem samogaszenia, falownik Deye SUN-10K-SG05LP3-EU-SM2, 10 kW, trójfazowy, zasilanie awaryjne, zabezpieczenia, montaż, zgłoszenie do operatora sieci
+- [Magazyn energii 11,8 kWh z montażem](https://backpower.pl/magazyn-energii-12-kwh): 22 900 zł brutto. magazyn Deye SE-F12, 11,8 kWh, falownik Deye SUN-10K-SG05LP3-EU-SM2, 10 kW, trójfazowy, zasilanie awaryjne, zabezpieczenia, montaż, zgłoszenie do operatora sieci
+- [Fotowoltaika 5 kWp z magazynem 10,24 kWh z montażem](https://backpower.pl/fotowoltaika-5-kwp-magazyn-10-kwh): 34 000 zł brutto. 10 paneli AIKO 500 W (5,0 kWp), magazyn Deye RW-L10.2, 10,24 kWh, falownik Deye 6 kW, hybrydowy, trójfazowy, zasilanie awaryjne, zabezpieczenia, montaż, zgłoszenie do operatora sieci
+- [Fotowoltaika 7,68 kWp z magazynem 16 kWh z montażem](https://backpower.pl/fotowoltaika-8-kwp-magazyn-16-kwh): 37 500 zł brutto. 16 paneli LONGi Hi-MO X10 480 W (7,68 kWp), magazyn Deye SE-F16, 16 kWh, falownik Deye SUN-10K-SG05LP3-EU-SM2, 10 kW, trójfazowy, zasilanie awaryjne, zabezpieczenia, montaż, zgłoszenie do operatora sieci
 
 Ceny dotyczą domu jednorodzinnego do 300 m². Zestawy z samym magazynem: dom z działającą fotowoltaiką i sprawną rozdzielnicą. Zestawy z panelami: dach skośny. Pompa ciepła powietrze-woda z montażem: od 33 900 zł brutto, dokładna cena po oględzinach.
 
